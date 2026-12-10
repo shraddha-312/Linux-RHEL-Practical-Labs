@@ -17,8 +17,6 @@ ls -l file1.txt
 ## 3. Change Permissions
 ```bash
 chmod 640 file1.txt
-or
-chmod u=rw,g=r,o= file1.txt
 ```
 
 ## 4. Verify Permissions
@@ -47,7 +45,10 @@ ls -l file1.txt
 - ls -l
 - touch
 
-## Default value of file is 644 and folder 755
+## Default Permissions
+- Common file permissions: 644
+- Common directory permissions: 755
+- Actual defaults depend on umask.
 
 ## Environment
 RHEL / CentOS Linux
