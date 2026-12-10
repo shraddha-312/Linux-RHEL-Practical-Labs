@@ -18,7 +18,7 @@ ls -l file1.txt
 ```bash
 chmod 640 file1.txt
 or
-chmod rw-r----- file1.txt
+chmod u=rw,g=r,o= file1.txt
 ```
 
 ## 4. Verify Permissions
